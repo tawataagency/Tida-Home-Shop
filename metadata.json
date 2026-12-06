@@ -1,0 +1,8 @@
+{
+  "name": "تیدا هوم شاپ",
+  "description": "پیش‌نمایش فروشگاه اینترنتی تیدا هوم شاپ— فروش آنلاین انواع ظروف آشپزخانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

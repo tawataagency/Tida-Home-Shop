@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FAF7F5"/>
+  <ellipse cx="200" cy="296" rx="122" ry="22" fill="#E8DDD6"/>
+  <!-- Saucer -->
+  <ellipse cx="200" cy="272" rx="116" ry="26" fill="#F4ECE7" stroke="#D7C5BA" stroke-width="3.5"/>
+  <ellipse cx="200" cy="268" rx="64" ry="13" fill="#EED2C6" opacity="0.7"/>
+  <!-- Handle -->
+  <path d="M262 182C292 182 304 202 300 222C296 240 278 248 254 246" stroke="#FFFDFB" stroke-width="16" stroke-linecap="round"/>
+  <path d="M262 182C292 182 304 202 300 222C296 240 278 248 254 246" stroke="#D7C5BA" stroke-width="3" stroke-linecap="round"/>
+  <!-- Cup Body -->
+  <path d="M126 164H264C262 224 238 264 195 264C152 264 128 224 126 164Z" fill="#FFFDFB" stroke="#D7C5BA" stroke-width="3.5"/>
+  <ellipse cx="195" cy="164" rx="69" ry="15" fill="#F4ECE7" stroke="#D7C5BA" stroke-width="3"/>
+  <ellipse cx="195" cy="167" rx="58" ry="9" fill="#C87564" opacity="0.35"/>
+  <!-- Hand-painted Daisy -->
+  <circle cx="195" cy="214" r="7" fill="#F3CEAA"/>
+  <ellipse cx="195" cy="199" rx="5" ry="9" fill="#EED2C6"/>
+  <ellipse cx="195" cy="229" rx="5" ry="9" fill="#EED2C6"/>
+  <ellipse cx="180" cy="214" rx="9" ry="5" fill="#EED2C6"/>
+  <ellipse cx="210" cy="214" rx="9" ry="5" fill="#EED2C6"/>
+  <path d="M168 232C158 226 150 218 148 206" stroke="#5C7A6B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M222 232C232 226 240 218 242 206" stroke="#5C7A6B" stroke-width="3" stroke-linecap="round"/>
+</svg>

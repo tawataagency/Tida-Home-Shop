@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FAF7F5"/>
+  <ellipse cx="200" cy="306" rx="142" ry="22" fill="#E8DDD6"/>
+  <!-- Wooden Tray Base -->
+  <ellipse cx="200" cy="252" rx="140" ry="52" fill="#8C5E44"/>
+  <ellipse cx="200" cy="242" rx="140" ry="50" fill="#B07D5C"/>
+  <ellipse cx="200" cy="242" rx="124" ry="40" fill="#C99A7A"/>
+  <!-- Wood grain lines -->
+  <path d="M104 236C146 226 244 228 292 240" stroke="#A67252" stroke-width="2" opacity="0.35" stroke-linecap="round"/>
+  <path d="M118 258C164 268 236 266 282 256" stroke="#A67252" stroke-width="2" opacity="0.35" stroke-linecap="round"/>
+  <!-- Ceramic Bowl 1 (Sage) -->
+  <path d="M108 188H186C184 220 168 232 147 232C126 232 110 220 108 188Z" fill="#7D9B8B"/>
+  <ellipse cx="147" cy="188" rx="39" ry="12" fill="#A5C0B1" stroke="#688575" stroke-width="2"/>
+  <!-- Ceramic Bowl 2 (Terracotta Rose) -->
+  <path d="M214 188H292C290 220 274 232 253 232C232 232 216 220 214 188Z" fill="#C87564"/>
+  <ellipse cx="253" cy="188" rx="39" ry="12" fill="#E5A598" stroke="#AD5747" stroke-width="2"/>
+  <!-- Ceramic Bowl 3 (Cream Center Back) -->
+  <path d="M161 154H239C237 184 221 196 200 196C179 196 163 184 161 154Z" fill="#EFE4DC"/>
+  <ellipse cx="200" cy="154" rx="39" ry="12" fill="#FFFDFB" stroke="#D8C6BA" stroke-width="2"/>
+  <!-- Little Spoon -->
+  <path d="M200 152L224 126" stroke="#8C5E44" stroke-width="5" stroke-linecap="round"/>
+</svg>

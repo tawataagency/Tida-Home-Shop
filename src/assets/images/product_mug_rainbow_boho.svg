@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FAF7F5"/>
+  <ellipse cx="200" cy="316" rx="108" ry="18" fill="#E8DDD6"/>
+  <!-- Mug handle -->
+  <path d="M272 152C306 152 322 174 322 204C322 234 306 254 272 254" stroke="#EED2C6" stroke-width="24" stroke-linecap="round"/>
+  <path d="M272 152C306 152 322 174 322 204C322 234 306 254 272 254" stroke="#C87564" stroke-width="6" stroke-linecap="round" opacity="0.25"/>
+  <!-- Mug body -->
+  <path d="M106 122H278V266C278 292 256 312 228 312H156C128 312 106 292 106 266V122Z" fill="#FFFDFB" stroke="#E2D3CA" stroke-width="4"/>
+  <!-- Rim -->
+  <ellipse cx="192" cy="122" rx="86" ry="16" fill="#F4ECE7" stroke="#E2D3CA" stroke-width="3.5"/>
+  <ellipse cx="192" cy="124" rx="74" ry="10" fill="#B78374" opacity="0.45"/>
+  <!-- Boho Rainbow Motif on Mug -->
+  <path d="M138 248C138 214 162 190 192 190C222 190 246 214 246 248" stroke="#C87564" stroke-width="11" stroke-linecap="round"/>
+  <path d="M154 248C154 223 171 206 192 206C213 206 230 223 230 248" stroke="#B78374" stroke-width="10" stroke-linecap="round"/>
+  <path d="M170 248C170 232 180 222 192 222C204 222 214 232 214 248" stroke="#EED2C6" stroke-width="9" stroke-linecap="round"/>
+  <!-- Heart -->
+  <path d="M192 256C192 256 183 247 183 241C183 237.5 186 235 189 235C190.8 235 191.7 236 192 237C192.3 236 193.2 235 195 235C198 235 201 237.5 201 241C201 247 192 256 192 256Z" fill="#F3CEAA"/>
+  <!-- Speckles -->
+  <circle cx="132" cy="166" r="2.5" fill="#B78374" opacity="0.45"/>
+  <circle cx="248" cy="172" r="2" fill="#B78374" opacity="0.45"/>
+  <circle cx="152" cy="284" r="2" fill="#B78374" opacity="0.4"/>
+  <circle cx="232" cy="280" r="2.5" fill="#B78374" opacity="0.4"/>
+</svg>

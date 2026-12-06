@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FAF7F5"/>
+  <ellipse cx="145" cy="298" rx="54" ry="12" fill="#E8DDD6"/>
+  <ellipse cx="255" cy="298" rx="54" ry="12" fill="#E8DDD6"/>
+  <!-- Left Shaker (Terracotta Blush) -->
+  <path d="M104 282C104 216 116 146 145 146C174 146 186 216 186 282C186 294 168 300 145 300C122 300 104 294 104 282Z" fill="#D48473" stroke="#AD5747" stroke-width="3"/>
+  <circle cx="137" cy="166" r="2.5" fill="#FAF7F5"/>
+  <circle cx="153" cy="166" r="2.5" fill="#FAF7F5"/>
+  <circle cx="145" cy="158" r="2.5" fill="#FAF7F5"/>
+  <circle cx="132" cy="222" r="2.5" fill="#FAF7F5" opacity="0.6"/>
+  <circle cx="158" cy="242" r="3" fill="#FAF7F5" opacity="0.6"/>
+  <!-- Right Shaker (Sage Cream) -->
+  <path d="M214 282C214 216 226 146 255 146C284 146 296 216 296 282C296 294 278 300 255 300C232 300 214 294 214 282Z" fill="#9BB5A6" stroke="#5C7A6B" stroke-width="3"/>
+  <circle cx="247" cy="166" r="2.5" fill="#FAF7F5"/>
+  <circle cx="263" cy="166" r="2.5" fill="#FAF7F5"/>
+  <circle cx="255" cy="158" r="2.5" fill="#FAF7F5"/>
+  <circle cx="240" cy="236" r="2.5" fill="#FAF7F5" opacity="0.6"/>
+  <circle cx="268" cy="214" r="3" fill="#FAF7F5" opacity="0.6"/>
+</svg>
